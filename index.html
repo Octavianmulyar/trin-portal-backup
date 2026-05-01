@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trin Portal</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      background-color: #f8faff;
+      font-family: sans-serif;
+    }
+    .card {
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+  </style>
+</head>
+
+<body class="flex flex-col items-center justify-center min-h-screen p-6">
+
+  <!-- TITLE -->
+  <h1 class="text-6xl font-bold text-blue-600 mb-4">Trin Portal</h1>
+
+  <!-- DESCRIPTION -->
+  <p class="text-gray-600 text-xl text-center max-w-2xl mb-12">
+    Your one-stop dashboard for student services and technology tools.<br>
+    Akses semua layanan kampus, proyek, dan sumber belajar dalam satu portal terpadu.
+  </p>
+
+  <!-- GRID -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl">
+
+    <!-- MONITOR -->
+    <a href="http://172.16.66.24:3001" target="_blank"
+       class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">📊 Trin Monitor</h2>
+      <p class="text-gray-500 text-sm">
+        Monitor status uptime layanan TRIN secara real-time.
+      </p>
+    </a>
+
+    <!-- WORDPRESS -->
+    <a href="http://172.16.66.24:8082" target="_blank"
+       class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">🌐 Trin Website</h2>
+      <p class="text-gray-500 text-sm">
+        Akses website WordPress utama.
+      </p>
+    </a>
+
+    <!-- FILEBROWSER -->
+    <a href="http://172.16.66.24:8080" target="_blank"
+       class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">📁 Trin Files</h2>
+      <p class="text-gray-500 text-sm">
+        Kelola file server dengan mudah.
+      </p>
+    </a>
+
+    <!-- ADMINER -->
+    <a href="http://172.16.66.24:8083" target="_blank"
+       class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">🗄️ Database</h2>
+      <p class="text-gray-500 text-sm">
+        Kelola database WordPress (Adminer).
+      </p>
+    </a>
+
+    <!-- PORTAINER -->
+    <a href="http://172.16.66.24:9000" target="_blank"
+       class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+      <h2 class="text-2xl font-bold text-gray-800 mb-2">⚙️ Portainer</h2>
+      <p class="text-gray-500 text-sm">
+        Manajemen container Docker.
+      </p>
+    </a>
+
+   <a href="http://172.16.66.24:8085" target="_blank"
+   class="card bg-white p-8 rounded-2xl shadow-lg text-center border border-gray-100">
+  <h2 class="text-2xl font-bold text-gray-800 mb-2">📜 Logs</h2>
+  <p class="text-gray-500 text-sm">
+    Monitoring log container Docker secara realtime.
+  </p>
+</a>
+
+  </div>
+
+</body>
+</html>
+
